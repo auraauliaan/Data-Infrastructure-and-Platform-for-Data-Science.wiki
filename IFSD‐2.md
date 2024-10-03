@@ -150,8 +150,6 @@ plt.ylabel('Frekuensi') #memberikan label y dengan Frekuensi
 plt.title('Distribusi Usia') #memberikan judul distribusi usia
 plt.show()
 ```
-![](https://drive.google.com/file/d/13ctL4O1zHzCv0PvCBI-SaiV3cwOdBqST/view?usp=drive_link)
-
 
 ```
 #membuat boxplot usia
