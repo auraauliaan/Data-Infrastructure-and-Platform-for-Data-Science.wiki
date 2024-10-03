@@ -296,3 +296,40 @@ plt.xlabel('Jam Penggunaan') #membuat x label
 plt.ylabel('Efektivitas VR') #membuat y label
 plt.show()
 ```
+```
+#correlation matrix
+corr = data[['Age', 'Hours_of_VR_Usage_Per_Week']].corr()
+sns.heatmap(corr, annot=True, cmap='coolwarm')
+plt.title('Matriks Korelasi')
+```
+
+## 7. Multivariate Analysis
+
+```
+#correlation matrix heatmaps
+correlation_matrix = data.select_dtypes(include=np.number).corr()
+#memilih kolom yang berisi numerik pada data dan corr() untuk menganalisis hubungan
+sns.heatmap(correlation_matrix, annot=True, cmap='summer') #annot menampilkan nilai korelasi
+plt.title('Matriks Korelasi')
+plt.show()
+```
+
+```
+#pair plot
+sns.pairplot(data[['Age', 'Hours_of_VR_Usage_Per_Week', 'Perceived_Effectiveness_of_VR']])
+plt.title('Pairplot untuk Korelasi')
+plt.show()
+```
+```
+#pair plot lainnya
+pair_plot = sns.pairplot(data[['Age', 'Hours_of_VR_Usage_Per_Week', 'Perceived_Effectiveness_of_VR']], hue='Perceived_Effectiveness_of_VR')
+pair_plot.fig.suptitle('Pairplot untuk Korelasi', y=1.02)  # y=1.02 untuk memindahkan judul sedikit ke atas
+plt.show()
+```
+```
+#facet grid
+g = sns.FacetGrid(data, col='Gender', hue='Grade_Level', height=4)
+g.map(sns.histplot, 'Age', bins=10, kde=True)
+g.add_legend()
+plt.show()
+```
