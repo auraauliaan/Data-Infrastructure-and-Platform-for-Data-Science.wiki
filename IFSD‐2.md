@@ -151,6 +151,7 @@ plt.title('Distribusi Usia') #memberikan judul distribusi usia
 plt.show()
 ```
 
+
 ```
 #membuat boxplot usia
 plt.boxplot(data['Age']) #membuat boxplot dengan kolom Age
