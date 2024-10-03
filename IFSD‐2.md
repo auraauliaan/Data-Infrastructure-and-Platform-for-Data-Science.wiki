@@ -2,7 +2,7 @@ Halo, Selamat datang pada Wiki Infrastruktur dan Platform Untuk Sains Data. Pada
 
 Code dan Output lebih jelas dapat dilihat 
 
-https://github.com/auraauliaan/Infrastruktur-dan-Platform-Untuk-Sains-Data/blob/main/code_IFSD_2.ipynb 
+https://github.com/auraauliaan/Infrastruktur-dan-Platform-Untuk-Sains-Data/blob/main/Tugas_IFSD_2.ipynb
 
 # 1. Exploratory Data Analysis (EDA)
 EDA adalah langkah awal penting untuk menjelajahi dan memahami dataset. Bisa melalui visualisasi, mengidentifikasi pola, mengecek konsisten data, dan lain-lain. Dengan EDA banyak hal yang bisa terjawab seperti : 
