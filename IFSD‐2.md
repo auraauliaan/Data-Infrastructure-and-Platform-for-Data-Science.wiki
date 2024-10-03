@@ -31,6 +31,10 @@ Nah itu dia sedikit mengenai EDA, di bawah ini akan didemokan dengan menggunakan
 **1. Import Libraries**
 Import libraries yang telah disesuaikan dengan kebutuhan. Pada case ini, akan digunakan beberapa libraries seperti numpy, pandas, matplotlib, seaborn)
 
+```import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
 ```python
 def hello_world():
     print("Hello, World!")> > 
