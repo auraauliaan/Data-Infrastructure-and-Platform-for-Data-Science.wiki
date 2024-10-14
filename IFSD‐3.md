@@ -222,4 +222,6 @@ sns.heatmap(korelasi_pearson, annot=True, cmap='coolwarm', fmt='.2f', linewidths
 plt.title('Matriks Korelasi dengan Pearson')
 plt.show()
 ```
+Dari korelasi tersebut dapat disimpuklkan bahwa kolom yang memiliki nilai 1 memiliki korelasi yang kuat, jika 0 tidak korelasi dan -1 korelasinya sangat rendah.
 
+Dari Korelasi Pearson tersebut dapat diperoleh insight bahwa selain korelasi dengan kolom itu sendiri maka yang lain berkorelasi lemah yakni 0.01 dan dengan kolom sendiri 1 yaitu kuat
